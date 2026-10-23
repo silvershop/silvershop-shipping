@@ -48,7 +48,7 @@ class ZonedShippingMethod extends ShippingMethod
         $rate = null;
         $ids = Zone::get_zones_for_address($address);
 
-        if (!$ids->exists()) {
+        if (!$ids || !$ids->exists()) {
             return $this->CalculatedRate = $rate;
         }
 
