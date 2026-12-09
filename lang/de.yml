@@ -1,12 +1,4 @@
 de:
-  ShippingMethodAdmin:
-    MENUTITLE: Versand
-  ShippingMethod:
-    SINGULARNAME: Versandart
-    PLURALNAME: Versandarten
-  Warehouse:
-    SINGULARNAME: Lager
-    PLURALNAME: Lager
   ShippingCheckoutComponent:
     ShippingOptions: 'Versandarten'
     ShippingMethodNotProvidedMessage: 'Keine Versandart angegeben'
@@ -22,5 +14,13 @@ de:
     FormActionTitle: 'Versandkosten berechnen'
     FormActionWarningMessage: 'Für die Adresse wurden keine Versandkosten gefunden'
     FormActionWarningCode: 'warning'
-  ShippingFrameworkModifier:
+  SilverShop\Shipping\Admin\ShippingMethodAdmin:
+    MENUTITLE: 'Versand'
+  SilverShop\Shipping\Model\ShippingMethod:
+    SINGULARNAME: 'Versandart'
+    PLURALNAME: 'Versandarten'
+  SilverShop\Shipping\Model\Warehouse:
+    SINGULARNAME: 'Lager'
+    PLURALNAME: 'Lager'
+  SilverShop\Shipping\ShippingFrameworkModifier:
     SINGULARNAME: 'Versand'

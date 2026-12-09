@@ -1,0 +1,26 @@
+es:
+  ShippingCheckoutComponent:
+    ShippingOptions: 'Opciones de envío'
+    ShippingMethodNotProvidedMessage: 'Elige un método de envío'
+    ShippingMethodDoesNotExistMessage: 'Este método de envío no está disponible'
+    ShippingMethodErrorCode: 'ShippingMethod'
+  CheckoutStep_ShippingMethod:
+    ShippingOptions: 'Opciones de envío'
+    NoShippingMethods: '<p class="message warning">No hay métodos de envío disponibles</p>'
+  OrderShippingExtension:
+    NoPackage: 'La información de envío no está disponible'
+    NoAddress: 'No se ha indicado ninguna dirección'
+  ShippingEstimateForm:
+    FormActionTitle: 'Calcular gastos de envío'
+    FormActionWarningMessage: 'No se encontraron tarifas de envío para esta dirección.'
+    FormActionWarningCode: 'warning'
+  SilverShop\Shipping\Admin\ShippingMethodAdmin:
+    MENUTITLE: 'Envío'
+  SilverShop\Shipping\Model\ShippingMethod:
+    SINGULARNAME: 'Método de envío'
+    PLURALNAME: 'Métodos de envío'
+  SilverShop\Shipping\Model\Warehouse:
+    SINGULARNAME: 'Almacén'
+    PLURALNAME: 'Almacenes'
+  SilverShop\Shipping\ShippingFrameworkModifier:
+    SINGULARNAME: 'Envío'
