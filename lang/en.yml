@@ -14,5 +14,13 @@ en:
     FormActionTitle: 'Estimate'
     FormActionWarningMessage: 'No estimates could be found for that location.'
     FormActionWarningCode: 'warning'
-  ShippingFrameworkModifier:
+  SilverShop\Shipping\Admin\ShippingMethodAdmin:
+    MENUTITLE: 'Shipping'
+  SilverShop\Shipping\Model\ShippingMethod:
+    SINGULARNAME: 'Shipping Method'
+    PLURALNAME: 'Shipping Methods'
+  SilverShop\Shipping\Model\Warehouse:
+    SINGULARNAME: 'Warehouse'
+    PLURALNAME: 'Warehouses'
+  SilverShop\Shipping\ShippingFrameworkModifier:
     SINGULARNAME: 'Shipping'

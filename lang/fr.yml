@@ -1,0 +1,26 @@
+fr:
+  ShippingCheckoutComponent:
+    ShippingOptions: 'Options de livraison'
+    ShippingMethodNotProvidedMessage: 'Veuillez choisir un mode de livraison'
+    ShippingMethodDoesNotExistMessage: 'Ce mode de livraison n''est pas disponible'
+    ShippingMethodErrorCode: 'ShippingMethod'
+  CheckoutStep_ShippingMethod:
+    ShippingOptions: 'Options de livraison'
+    NoShippingMethods: '<p class="message warning">Aucun mode de livraison disponible</p>'
+  OrderShippingExtension:
+    NoPackage: 'Les informations d''expédition ne sont pas disponibles'
+    NoAddress: 'Aucune adresse n''a été saisie'
+  ShippingEstimateForm:
+    FormActionTitle: 'Calculer les frais de livraison'
+    FormActionWarningMessage: 'Aucun tarif de livraison trouvé pour cette adresse.'
+    FormActionWarningCode: 'warning'
+  SilverShop\Shipping\Admin\ShippingMethodAdmin:
+    MENUTITLE: 'Livraison'
+  SilverShop\Shipping\Model\ShippingMethod:
+    SINGULARNAME: 'Mode de livraison'
+    PLURALNAME: 'Modes de livraison'
+  SilverShop\Shipping\Model\Warehouse:
+    SINGULARNAME: 'Entrepôt'
+    PLURALNAME: 'Entrepôts'
+  SilverShop\Shipping\ShippingFrameworkModifier:
+    SINGULARNAME: 'Livraison'

@@ -1,0 +1,26 @@
+nl:
+  ShippingCheckoutComponent:
+    ShippingOptions: 'Verzendopties'
+    ShippingMethodNotProvidedMessage: 'Kies een verzendmethode'
+    ShippingMethodDoesNotExistMessage: 'Deze verzendmethode is niet beschikbaar'
+    ShippingMethodErrorCode: 'ShippingMethod'
+  CheckoutStep_ShippingMethod:
+    ShippingOptions: 'Verzendopties'
+    NoShippingMethods: '<p class="message warning">Er zijn geen verzendmethoden beschikbaar</p>'
+  OrderShippingExtension:
+    NoPackage: 'Er is geen verzendinformatie beschikbaar'
+    NoAddress: 'Er is geen adres ingevuld'
+  ShippingEstimateForm:
+    FormActionTitle: 'Bereken verzendkosten'
+    FormActionWarningMessage: 'Voor dit adres zijn geen verzendkosten gevonden.'
+    FormActionWarningCode: 'warning'
+  SilverShop\Shipping\Admin\ShippingMethodAdmin:
+    MENUTITLE: 'Verzending'
+  SilverShop\Shipping\Model\ShippingMethod:
+    SINGULARNAME: 'Verzendmethode'
+    PLURALNAME: 'Verzendmethoden'
+  SilverShop\Shipping\Model\Warehouse:
+    SINGULARNAME: 'Magazijn'
+    PLURALNAME: 'Magazijnen'
+  SilverShop\Shipping\ShippingFrameworkModifier:
+    SINGULARNAME: 'Verzending'

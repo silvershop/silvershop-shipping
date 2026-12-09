@@ -14,5 +14,5 @@ nb:
     FormActionTitle: 'Estimer'
     FormActionWarningMessage: 'Kunne ikke beregne estimat for din lokasjon.'
     FormActionWarningCode: 'warning'
-  ShippingFrameworkModifier:
+  SilverShop\Shipping\ShippingFrameworkModifier:
     SINGULARNAME: 'Frakt'

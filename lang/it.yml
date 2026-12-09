@@ -1,0 +1,26 @@
+it:
+  ShippingCheckoutComponent:
+    ShippingOptions: 'Opzioni di spedizione'
+    ShippingMethodNotProvidedMessage: 'Scegli un metodo di spedizione'
+    ShippingMethodDoesNotExistMessage: 'Questo metodo di spedizione non è disponibile'
+    ShippingMethodErrorCode: 'ShippingMethod'
+  CheckoutStep_ShippingMethod:
+    ShippingOptions: 'Opzioni di spedizione'
+    NoShippingMethods: '<p class="message warning">Nessun metodo di spedizione disponibile</p>'
+  OrderShippingExtension:
+    NoPackage: 'Le informazioni di spedizione non sono disponibili'
+    NoAddress: 'Non è stato inserito alcun indirizzo'
+  ShippingEstimateForm:
+    FormActionTitle: 'Calcola le spese di spedizione'
+    FormActionWarningMessage: 'Nessuna tariffa di spedizione trovata per questo indirizzo.'
+    FormActionWarningCode: 'warning'
+  SilverShop\Shipping\Admin\ShippingMethodAdmin:
+    MENUTITLE: 'Spedizione'
+  SilverShop\Shipping\Model\ShippingMethod:
+    SINGULARNAME: 'Metodo di spedizione'
+    PLURALNAME: 'Metodi di spedizione'
+  SilverShop\Shipping\Model\Warehouse:
+    SINGULARNAME: 'Magazzino'
+    PLURALNAME: 'Magazzini'
+  SilverShop\Shipping\ShippingFrameworkModifier:
+    SINGULARNAME: 'Spedizione'
