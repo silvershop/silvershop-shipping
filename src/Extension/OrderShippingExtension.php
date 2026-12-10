@@ -82,6 +82,25 @@ class OrderShippingExtension extends Extension
     }
 
     /**
+     * Whether a shipping method still has to be chosen: there is none on the order, or the chosen one is not offered
+     * (any more) for its contents and address. Also true when no method is offered at all, as the order can't be
+     * shipped then. Always false for a shop without enabled shipping methods.
+     *
+     * Use the updateNeedsShippingMethod hook for orders that don't need shipping, e.g. with only downloads.
+     */
+    public function needsShippingMethod(): bool
+    {
+        $order = $this->getOwner();
+        $methods = ShippingEstimator::create($order)->getShippingMethods();
+        $needed = $methods && $methods->exists()
+            && !($order->ShippingMethodID && $order->getShippingEstimates()->find('ID', $order->ShippingMethodID));
+
+        $order->extend('updateNeedsShippingMethod', $needed);
+
+        return (bool) $needed;
+    }
+
+    /**
      * Set shipping method and shipping cost
      *
      * @param  $option ShippingMethod shipping option to set, and calculate shipping from
