@@ -116,6 +116,17 @@ class CheckoutStepShippingMethod extends CheckoutStep
         $order->calculate();
         $order->write();
 
+        // stay on this step without a method; when none are offered the form already says so
+        if ($order->needsShippingMethod()) {
+            if ($order->getShippingEstimates()->exists()) {
+                $form->sessionMessage(
+                    _t('ShippingCheckoutComponent.ShippingMethodNotProvidedMessage', 'Shipping method not provided')
+                );
+            }
+
+            return $this->owner->redirect($this->owner->Link('shippingmethod'));
+        }
+
         return $this->owner->redirect($this->NextStepLink());
     }
 }

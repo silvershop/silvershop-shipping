@@ -11,3 +11,6 @@ SilverShop\Model\Order:
 SilverShop\Page\CartPageController:
   extensions:
     - SilverShop\Shipping\Extension\CartPageShippingExtension
+SilverShop\Page\CheckoutPageController:
+  extensions:
+    - SilverShop\Shipping\Extension\CheckoutPageShippingExtension

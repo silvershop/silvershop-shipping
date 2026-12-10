@@ -42,6 +42,21 @@ SilverShop\Page\CheckoutPage:
 If included, remove SteppedCheckout::setupSteps() from your _config.php file (SteppedCheckout::setupSteps() creates default checkout page steps no longer
 needed with the above YAML entries).
 
+With the `shippingmethod` step, an order can only be placed with a shipping method that is offered for its contents
+and address. Without one the customer is sent back to that step. This also applies when no method is offered at all,
+for example for a country you don't ship to. A shop without enabled shipping methods is not affected.
+
+If some orders don't need shipping (for example only downloads), say so in an extension on `SilverShop\Model\Order`:
+
+```php
+protected function updateNeedsShippingMethod(bool &$needed): void
+{
+    if ($this->getOwner()->HasOnlyDownloads()) { // your own check
+        $needed = false;
+    }
+}
+```
+
 To add the shipping estimation form to your CartPage template, add the following
 somewhere on your CartPage.ss template:
 
